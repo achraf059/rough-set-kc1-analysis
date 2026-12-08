@@ -1,0 +1,13 @@
+/*
+!/src/
+/src/*
+!/src/audit.py
+!/src/experiment.py
+!/src/rough_set.py
+!/src/load_data.py
+!/src/reduct_whole_data.py
+!/HOW_TO_RUN.md
+!/METHODOLOGY_AND_RESULTS.md
+!/README.md
+!/requirements.txt
+!/.gitignore
